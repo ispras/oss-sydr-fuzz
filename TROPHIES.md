@@ -1,8 +1,8 @@
 # Trophies
 
 [Sydr-fuzz](https://sydr-fuzz.github.io) discovered
-204 new bugs in
-35 open source projects.
+208 new bugs in
+37 open source projects.
 
 * audk:
     * <https://github.com/acidanthera/audk/commit/7da674d1c923b52013bd108f82211b1561880c55>
@@ -57,6 +57,10 @@
     * <https://github.com/image-rs/image/issues/1778> (PR: <https://github.com/image-rs/image/pull/1781>)
     * <https://github.com/image-rs/image-tiff/pull/200>
     * <https://github.com/image-rs/image/issues/1854>
+* llama.cpp:
+    * <https://github.com/ggml-org/llama.cpp/pulls/29382>
+    * <https://github.com/ggml-org/llama.cpp/pulls/29384>
+    * [CVE-2026-137057] <https://github.com/ggml-org/llama.cpp/pulls/32551>
 * libheif:
     * <https://github.com/strukturag/libheif/pull/1575>
     * <https://github.com/strukturag/libheif/issues/1579>
@@ -227,6 +231,8 @@
     * <https://github.com/pytorch/vision/pull/6456>
     * <https://github.com/pytorch/vision/pull/7691>
     * <https://github.com/pytorch/vision/issues/7936>
+* TorchCodec:
+    * <https://github.com/meta-pytorch/torchcodec/pull/1764>
 * unbound:
     * <https://github.com/NLnetLabs/unbound/issues/637>
     * <https://github.com/NLnetLabs/unbound/pull/909>
