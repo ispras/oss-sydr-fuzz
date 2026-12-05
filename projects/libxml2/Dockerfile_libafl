@@ -19,16 +19,16 @@ FROM $BASE_IMAGE
 
 ARG SYDR_ARCHIVE="./sydr.zip"
 
+SHELL ["/bin/bash", "-c"]
+
 WORKDIR /
 
 # Clone target from GitHub.
-RUN git clone https://gitlab.gnome.org/GNOME/libxml2.git libxml2_ef709ce2
+RUN git clone https://gitlab.gnome.org/GNOME/libxml2.git libxml2
 
-WORKDIR /libxml2_ef709ce2
+WORKDIR /libxml2
 
-RUN git checkout ef709ce2 && git submodule update --init --recursive
-COPY patch /
-RUN git apply /patch
+RUN git checkout ec6e3efb06d7b15cf5a2328fabd3845acea4c815 && git submodule update --init --recursive
 
 # Copy LibAFL-DiFuzz target template.
 COPY directed_target /directed_target
@@ -38,8 +38,8 @@ WORKDIR /directed_target
 
 # Build libxml for LibAFL-DiFuzz.
 ADD ${SYDR_ARCHIVE} ./
-RUN unzip -o ${SYDR_ARCHIVE} && rm ${SYDR_ARCHIVE}
-RUN OUT_DIR=/ DIFUZZ_ICACHE=libxml2 cargo make all --makefile Makefile.extended.toml
+RUN ( unzip -o ${SYDR_ARCHIVE} || (( $? == 2 )) ) && rm ${SYDR_ARCHIVE}
+#RUN OUT_DIR=/ DIFUZZ_ICACHE=libxml2 cargo make all --makefile Makefile.extended.toml
 
 # Prepare seed corpus.
-RUN mkdir /corpus; cp -r /libxml2_ef709ce2/test/dtd* /corpus; cp -r /libxml2_ef709ce2/test/dtds/* /corpus; rm /corpus/dtd1
+RUN mv ./corpus/ /

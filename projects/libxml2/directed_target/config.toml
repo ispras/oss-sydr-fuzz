@@ -14,28 +14,23 @@
 #
 ################################################################################
 
+# XML001 
 [[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2637
+file = "/libxml2/valid.c"
+line = 1312
 
+# XML004
 [[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2638
+file = "/libxml2/xzlib.c"
+line = 594
 
+# XML011
 [[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2639
+file = "/libxml2/xmlstring.c"
+line = 463
 
+# XML016
 [[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2640
+file = "/libxml2/xmlregexp.c"
+line = 5144
 
-# Targets from AFLGO
-[[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 1189
-
-# Additional target
-[[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 1181

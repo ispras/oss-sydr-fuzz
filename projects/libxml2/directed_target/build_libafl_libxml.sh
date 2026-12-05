@@ -17,7 +17,7 @@
 #!/bin/bash -eu
 
 # Build LibAFL-DiFuzz libxml target.
-cd /libxml2_ef709ce2
+cd /libxml2
 rm -rf build && mkdir -p build/temp
 
 export LLVM_BINDIR="/usr/bin"
