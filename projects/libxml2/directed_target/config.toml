@@ -24,13 +24,8 @@ line = 1312
 file = "/libxml2/xzlib.c"
 line = 594
 
-# XML011
+# XML009
 [[target]]
-file = "/libxml2/xmlstring.c"
-line = 463
-
-# XML016
-[[target]]
-file = "/libxml2/xmlregexp.c"
-line = 5144
+file = "/libxml2/parser.c"
+line = 10435
 
