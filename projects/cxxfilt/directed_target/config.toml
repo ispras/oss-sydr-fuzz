@@ -22,32 +22,3 @@ line = 4319
 file = "/cxxfilt-CVE-2016-4487/libiberty/cp-demangle.c"
 line = 1596
 
-# Targets from AFLGO
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/binutils/cxxfilt.c"
-line = 227
-
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/binutils/cxxfilt.c"
-line = 62
-
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/libiberty/cplus-dem.c"
-line = 886
-
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/libiberty/cplus-dem.c"
-line = 1203
-
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/libiberty/cplus-dem.c"
-line = 1490
-
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/libiberty/cplus-dem.c"
-line = 2594
-
-[[target]]
-file = "/cxxfilt-CVE-2016-4487/libiberty/cplus-dem.c"
-line = 4319
-

@@ -16,9 +16,5 @@
 
 [[target]]
 file = "/libming-CVE-2018-8807/util/outputscript.c"
-line = 1429
+line = 1493
 
-# Targets from AFLGO
-[[target]]
-file = "/libming-CVE-2018-8807/util/decompile.c"
-line = 349

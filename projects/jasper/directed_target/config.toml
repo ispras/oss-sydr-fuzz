@@ -14,44 +14,7 @@
 #
 ################################################################################
 
-# Target point 1
 [[target]]
 file = "/jasper-CVE-2015-5221/src/libjasper/mif/mif_cod.c"
 line = 491
 
-# Targets from AFLGO
-[[target]]
-file = "/jasper-CVE-2015-5221/src/appl/jasper.c"
-line = 229
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/base/jas_tvp.c"
-line = 111
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/base/jas_tvp.c"
-line = 96
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/base/jas_image.c"
-line = 372
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/mif/mif_cod.c"
-line = 587
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/mif/mif_cod.c"
-line = 497
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/mif/mif_cod.c"
-line = 166
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/mif/mif_cod.c"
-line = 573
-
-[[target]]
-file = "/jasper-CVE-2015-5221/src/libjasper/mif/mif_cod.c"
-line = 536

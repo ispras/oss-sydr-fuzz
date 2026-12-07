@@ -16,26 +16,8 @@
 
 [[target]]
 file = "/libxml2_ef709ce2/valid.c"
-line = 2637
-
-[[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2638
-
-[[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2639
-
-[[target]]
-file = "/libxml2_ef709ce2/valid.c"
-line = 2640
-
-# Targets from AFLGO
-[[target]]
-file = "/libxml2_ef709ce2/valid.c"
 line = 1189
 
-# Additional target
 [[target]]
 file = "/libxml2_ef709ce2/valid.c"
 line = 1181
